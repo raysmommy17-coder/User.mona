@@ -1,2 +1,2 @@
-close delete all User.mona
-user:mona
+close delete file..-23 all User.mona
+user.Mona
